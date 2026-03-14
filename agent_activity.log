@@ -1,0 +1,78 @@
+
+==================================================
+Time: 2026-03-14 19:26:35
+
+Query:
+show stuck ROs in CA
+
+Response:
+Stuck RO tracker rendered.
+==================================================
+
+==================================================
+Time: 2026-03-14 19:27:13
+
+Query:
+Show me all stuck roster operations
+
+Response:
+Stuck RO tracker rendered.
+==================================================
+
+==================================================
+Time: 2026-03-14 19:34:53
+
+Query:
+show stuck ROs in CA
+
+Response:
+Stuck RO tracker rendered.
+==================================================
+
+==================================================
+Time: 2026-03-14 19:37:17
+
+Query:
+Run retry effectiveness analysis
+
+Response:
+Stuck RO tracker rendered.
+==================================================
+
+==================================================
+Time: 2026-03-14 19:37:28
+
+Query:
+Generate pipeline health report for TX
+
+Response:
+Fallback — Stuck ROs:
+
+     RO_ID                       ORG_NM CNT_STATE LATEST_STAGE_NM
+RO-2380443    Burrell Behavioral Health        MO     DART_REVIEW
+RO-2340485 Absolute Primary Care Center        NV  PRE_PROCESSING
+==================================================
+
+==================================================
+Time: 2026-03-14 19:37:32
+
+Query:
+Show me all stuck roster operations
+
+Response:
+Stuck RO tracker rendered.
+==================================================
+
+==================================================
+Time: 2026-03-14 19:37:33
+
+Query:
+Generate pipeline health report for TX
+
+Response:
+Fallback — Stuck ROs:
+
+     RO_ID                       ORG_NM CNT_STATE LATEST_STAGE_NM
+RO-2380443    Burrell Behavioral Health        MO     DART_REVIEW
+RO-2340485 Absolute Primary Care Center        NV  PRE_PROCESSING
+==================================================

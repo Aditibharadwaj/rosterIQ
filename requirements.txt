@@ -1,0 +1,11 @@
+langchain==0.1.16
+langchain-groq
+chromadb
+pandas
+duckdb
+plotly
+tavily-python
+faiss-cpu
+sentence-transformers
+streamlit>=1.32.0
+python-dotenv

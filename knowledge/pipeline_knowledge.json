@@ -1,0 +1,17 @@
+{
+  "PRE_PROCESSING": "Initial stage where the roster file is validated for structure and format.",
+  "MAPPING_APPROVAL": "Stage where provider attributes are mapped to internal data schemas.",
+  "ISF_GEN": "Stage where Intermediate Structured Files are generated for downstream processing.",
+  "DART_GENERATION": "Stage where provider roster packages are generated for validation.",
+  "DART_REVIEW": "Stage where generated roster files are reviewed and validated.",
+  "DART_UI_VALIDATION": "Stage where validation is performed through the DART user interface.",
+  "SPS_LOAD": "Final stage where validated provider data is loaded into the system.",
+  "IS_STUCK": "Indicates that the roster operation is halted in a pipeline stage and requires investigation.",
+  "IS_FAILED": "Indicates the roster operation has failed due to validation or processing errors.",
+  "Green": "Stage health is normal and processing time is within acceptable limits.",
+  "Yellow": "Stage health indicates a warning, processing time is slightly higher than expected.",
+  "Red": "Stage health indicates a critical issue or abnormal delay in processing.",
+  "Red health flag": "Indicates a critical pipeline issue where stage duration significantly exceeds historical averages and requires immediate investigation.",
+  "Yellow health flag": "Indicates a warning condition where stage duration is higher than expected but not critical.",
+  "Green health flag": "Indicates normal pipeline operation where stage duration is within acceptable thresholds."
+}
